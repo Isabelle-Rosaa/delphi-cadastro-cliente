@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/01/18 00:26:58.000.018,=C:\Users\isabelle.rosa\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/18 16:09:48.784,=C:\Users\isabelle.rosa\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/18 16:31:16.746,C:\Users\isabelle.rosa\Desktop\Cursos Pessoais\DELPHI\5-Cadastro\Unitformprincipal.dfm=C:\Users\isabelle.rosa\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/01/18 16:31:16.746,C:\Users\isabelle.rosa\Desktop\Cursos Pessoais\DELPHI\5-Cadastro\Unitformprincipal.pas=C:\Users\isabelle.rosa\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/01/18 16:31:35.186,C:\Users\isabelle.rosa\Desktop\Cursos Pessoais\DELPHI\5-Cadastro\CadastroClientes.dproj=C:\Users\isabelle.rosa\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
